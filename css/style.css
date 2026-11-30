@@ -1,0 +1,214 @@
+/* 极简写作博客样式：阅读优先，黑白灰，衬线字体，留白 */
+:root {
+  --bg: #fdfdfc;
+  --text: #2b2b2b;
+  --text-light: #777771;
+  --text-lighter: #a3a39d;
+  --border: #e6e6e1;
+  --accent: #33332f;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 72px 24px 60px;
+}
+
+/* 站点头部 */
+.site-header {
+  margin-bottom: 64px;
+}
+
+.header-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-title {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.site-nav a {
+  margin-left: 24px;
+  font-size: 15px;
+  color: var(--text-light);
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+}
+
+.site-desc {
+  margin-top: 16px;
+  font-size: 15px;
+  color: var(--text-light);
+  letter-spacing: 0.5px;
+}
+
+/* 文章列表 */
+.post-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-item {
+  display: block;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+  color: inherit;
+}
+
+.post-item:first-child {
+  padding-top: 4px;
+}
+
+.post-item:hover .post-item-title {
+  color: var(--text-light);
+}
+
+.post-item-date {
+  font-size: 14px;
+  color: var(--text-lighter);
+  letter-spacing: 1px;
+}
+
+.post-item-title {
+  margin: 8px 0 10px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--accent);
+  transition: color 0.2s;
+}
+
+.post-item-summary {
+  font-size: 16px;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+/* 文章正文 */
+.post {
+  min-height: 320px;
+}
+
+.post-title {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+.post-meta {
+  font-size: 14px;
+  color: var(--text-lighter);
+  letter-spacing: 1px;
+  margin-bottom: 48px;
+}
+
+.post-content p {
+  margin: 0 0 24px;
+}
+
+.post-content h2 {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 44px 0 18px;
+}
+
+.post-content blockquote {
+  margin: 32px 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--border);
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.post-content ul {
+  margin: 0 0 24px;
+  padding-left: 24px;
+}
+
+.post-content li {
+  margin-bottom: 8px;
+}
+
+.post-content a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border);
+}
+
+.post-content a:hover {
+  text-decoration-color: var(--accent);
+}
+
+/* 返回链接 */
+.back-link {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.back-link a {
+  font-size: 15px;
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+.back-link a:hover {
+  color: var(--accent);
+}
+
+/* 页脚 */
+.site-footer {
+  margin-top: 80px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-lighter);
+  letter-spacing: 0.5px;
+}
+
+/* 响应式 */
+@media (max-width: 600px) {
+  .container {
+    padding: 48px 20px 40px;
+  }
+  .site-header {
+    margin-bottom: 48px;
+  }
+  .post-title {
+    font-size: 27px;
+  }
+  body {
+    font-size: 16px;
+  }
+}
